@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facebook</title>
+  <style>
+    :root {
+      --blue: #1877f2;
+      --green: #42b72a;
+      --page: #f0f2f5;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--page);
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1c1e21;
+    }
+
+    .container {
+      width: min(980px, 92%);
+      display: grid;
+      grid-template-columns: 1.1fr 0.75fr;
+      align-items: center;
+      gap: 70px;
+      margin-top: -40px;
+    }
+
+    .brand h1 {
+      margin: 0 0 10px;
+      color: var(--blue);
+      font-size: 64px;
+      letter-spacing: -4px;
+      line-height: 1;
+    }
+
+    .brand p {
+      max-width: 510px;
+      margin: 0;
+      font-size: 28px;
+      line-height: 32px;
+    }
+
+    .login-box {
+      background: #fff;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.16);
+      text-align: center;
+    }
+
+    input {
+      width: 100%;
+      height: 52px;
+      margin-bottom: 12px;
+      padding: 14px 16px;
+      border: 1px solid #dddfe2;
+      border-radius: 6px;
+      font-size: 17px;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #1877f2;
+      box-shadow: 0 0 0 2px #e7f3ff;
+    }
+
+    button {
+      border: 0;
+      border-radius: 6px;
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .login-button {
+      width: 100%;
+      height: 48px;
+      background: var(--blue);
+      font-size: 20px;
+    }
+
+    .login-button:hover { background: #166fe5; }
+
+    .forgot {
+      display: block;
+      margin: 16px 0;
+      color: #1877f2;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .divider {
+      height: 1px;
+      background: #dadde1;
+      margin: 20px 0;
+    }
+
+    .create-button {
+      height: 48px;
+      padding: 0 16px;
+      background: var(--green);
+      font-size: 17px;
+    }
+
+    .create-button:hover { background: #36a420; }
+
+    .message {
+      display: none;
+      margin: 12px 0 0;
+      padding: 10px;
+      border-radius: 6px;
+      background: #e7f3ff;
+      color: #1877f2;
+      font-size: 14px;
+    }
+
+    @media (max-width: 850px) {
+      body { align-items: flex-start; }
+
+      .container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin-top: 70px;
+        text-align: center;
+      }
+
+      .brand h1 { font-size: 52px; }
+
+      .brand p {
+        max-width: 400px;
+        margin: 0 auto;
+        font-size: 22px;
+      }
+
+      .login-box { max-width: 400px; width: 100%; margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="brand">
+      <h1>facebook</h1>
+      <p>Facebook helps you connect and share with the people in your life.</p>
+    </section>
+
+    <section>
+      <form class="login-box" id="loginForm">
+        <input type="text" id="email" placeholder="Email address or phone number" aria-label="Email address or phone number" required>
+        <input type="password" id="password" placeholder="Password" aria-label="Password" required>
+        <button class="login-button" type="submit">Log in</button>
+        <a class="forgot" href="#">Forgotten password?</a>
+        <div class="divider"></div>
+        <button class="create-button" type="button" id="createAccount">Create new account</button>
+        <p class="message" id="message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById('loginForm');
+    const message = document.getElementById('message');
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      message.textContent = 'This is a design demo — no login information is stored.';
+      message.style.display = 'block';
+    });
+
+    document.getElementById('createAccount').addEventListener('click', function () {
+      message.textContent = 'Account creation would open on the next page.';
+      message.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
