@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facebook Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="logo" href="#" aria-label="Facebook">f</a>
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input type="search" placeholder="Search Facebook" aria-label="Search Facebook">
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a class="nav-item active" href="#" aria-label="Home">⌂</a>
+      <a class="nav-item" href="#" aria-label="Watch">▰</a>
+      <a class="nav-item" href="#" aria-label="Marketplace">▣</a>
+      <a class="nav-item" href="#" aria-label="Groups">♟</a>
+      <a class="nav-item" href="#" aria-label="Gaming">◉</a>
+    </nav>
+
+    <div class="topbar-right">
+      <button class="round-button" aria-label="Create">＋</button>
+      <button class="round-button" aria-label="Messages">◌</button>
+      <button class="round-button" aria-label="Notifications">●</button>
+      <button class="avatar-button" aria-label="Account">T</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="left-sidebar">
+      <a class="side-link" href="#"><span class="side-avatar">T</span><span>Tauqeer</span></a>
+      <a class="side-link" href="#"><span class="side-icon blue">👥</span><span>Friends</span></a>
+      <a class="side-link" href="#"><span class="side-icon green">▦</span><span>Feeds</span></a>
+      <a class="side-link" href="#"><span class="side-icon blue">◷</span><span>Memories</span></a>
+      <a class="side-link" href="#"><span class="side-icon purple">♙</span><span>Groups</span></a>
+      <a class="side-link" href="#"><span class="side-icon red">▭</span><span>Video</span></a>
+      <a class="side-link" href="#"><span class="side-icon orange">🏪</span><span>Marketplace</span></a>
+      <a class="side-link" href="#"><span class="side-icon gray">⌄</span><span>See more</span></a>
+    </aside>
+
+    <section class="feed">
+      <div class="stories-card">
+        <article class="story create-story">
+          <div class="story-photo"></div>
+          <button class="add-story" aria-label="Create story">＋</button>
+          <p>Create story</p>
+        </article>
+        <article class="story story-one">
+          <div class="story-avatar">A</div>
+          <p>Ahmed Khan</p>
+        </article>
+        <article class="story story-two">
+          <div class="story-avatar">S</div>
+          <p>Sara Ali</p>
+        </article>
+        <article class="story story-three">
+          <div class="story-avatar">M</div>
+          <p>Mohammad</p>
+        </article>
+      </div>
+
+      <div class="composer">
+        <div class="composer-top">
+          <span class="side-avatar small">T</span>
+          <button class="post-input">What's on your mind, Tauqeer?</button>
+        </div>
+        <div class="composer-actions">
+          <button><span class="red-text">●</span> Live video</button>
+          <button><span class="green-text">▣</span> Photo/video</button>
+          <button><span class="yellow-text">☺</span> Feeling/activity</button>
+        </div>
+      </div>
+
+      <article class="post-card">
+        <header class="post-header">
+          <span class="post-avatar">A</span>
+          <div class="post-author">
+            <strong>Ahmed Khan</strong>
+            <small>Yesterday at 6:30 PM · 🌐</small>
+          </div>
+          <button class="post-menu" aria-label="Post menu">•••</button>
+        </header>
+        <p class="post-text">A beautiful day spent with friends. Sometimes the simplest moments become the best memories. 🌄</p>
+        <div class="post-image" role="img" aria-label="Scenic sunset"></div>
+        <footer class="post-footer">
+          <button>👍 Like</button>
+          <button>💬 Comment</button>
+          <button>↗ Share</button>
+        </footer>
+      </article>
+    </section>
+
+    <aside class="right-sidebar">
+      <h3>Contacts</h3>
+      <a class="contact" href="#"><span class="contact-avatar blue-avatar">A</span><span>Ahmed Khan</span></a>
+      <a class="contact" href="#"><span class="contact-avatar pink-avatar">S</span><span>Sara Ali</span></a>
+      <a class="contact" href="#"><span class="contact-avatar green-avatar">M</span><span>Mohammad</span></a>
+      <a class="contact" href="#"><span class="contact-avatar purple-avatar">H</span><span>Hamza</span></a>
+    </aside>
+  </main>
+</body>
+</html>
